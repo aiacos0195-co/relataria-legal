@@ -48,24 +48,34 @@ elimine la cuenta de otra persona.
 
 Al cerrar la cuenta se eliminan de forma permanente:
 
-- **Todas tus historias y sus capítulos**, incluidos los borradores no publicados.
-- **Tu perfil completo**: nombre visible, nombre de usuario, biografía, avatar y fecha de
+- **Todas tus historias y sus capítulos**, incluidos los borradores no publicados, con
+  todos los comentarios que contengan.
+- **Tu perfil completo**: nombre visible, nombre de usuario, biografía y fecha de
   nacimiento.
-- **Tus relaciones sociales**: seguidores, seguidos y tu biblioteca o listas de lectura.
+- **Tus listas de lectura y tu biblioteca.**
+- **Tus relaciones sociales**: a quién sigues, quién te sigue (también en los perfiles de
+  las otras cuentas) y tus bloqueos.
+- **Los avisos que tus acciones generaron** en otras cuentas.
 - **Tu acceso**: la cuenta se elimina del sistema de autenticación y no podrás volver a
   entrar con ella.
 
-## Qué datos pueden conservarse
+## Qué datos se conservan
 
-- **Comentarios que hayas dejado en obras de otros autores.** Pueden permanecer visibles
-  desvinculados de tu perfil, para no romper las conversaciones de terceros.
-- **Registros de moderación**, si tu cuenta estuvo implicada en un reporte. Se conservan
-  únicamente el tiempo necesario para atender obligaciones de seguridad de la comunidad.
+- **Comentarios que hayas dejado en obras de otros autores.** Se conservan
+  **anonimizados**: tu nombre se sustituye por «Cuenta eliminada» y dejan de estar
+  vinculados a tu cuenta, para no romper las conversaciones de terceros. Si quieres que
+  también se eliminen, indícalo en el correo y se retirarán manualmente.
+- **Imágenes** (portadas y avatar). Dejan de aparecer en Relataria al cerrar la cuenta,
+  y las borramos de imgbb en un plazo de **30 días**. Mientras tanto guardamos sus
+  direcciones solo para poder borrarlas.
+- **Un registro técnico del cierre** (tu identificador de usuario y la fecha), durante al
+  menos 24 horas, solo para impedir que la cuenta se vuelva a crear por error. Después
+  se elimina.
+- **Registros de moderación**, si tu cuenta estuvo implicada en un reporte. Se
+  conservan únicamente el tiempo necesario para atender obligaciones de seguridad de la
+  comunidad.
 - **Copias de seguridad técnicas** del proveedor de infraestructura (Google Firebase),
   que se sobrescriben en sus propios ciclos y no son accesibles desde la aplicación.
-
-Si quieres que también se eliminen tus comentarios, indícalo en el correo y se retirarán
-manualmente.
 
 ---
 
