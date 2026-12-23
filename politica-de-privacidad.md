@@ -3,7 +3,7 @@ title: Política de privacidad de Relataria
 permalink: /privacidad/
 ---
 
-**Última actualización:** 7 de diciembre de 2026
+**Última actualización:** 22 de diciembre de 2026
 
 Esta política explica qué datos personales trata la aplicación **Relataria**, con qué
 finalidad, con quién se comparten y cómo puedes controlarlos.
@@ -97,7 +97,7 @@ estos proveedores para funcionar:
 
 - **Google Firebase** (Authentication, Cloud Firestore, Cloud Messaging y
   Crashlytics): cuentas, base de datos, notificaciones e informes de fallos.
-- **Inicio de sesión con Google** y **con Facebook**: solo si eliges esos métodos. En
+- **Inicio de sesión con Google**: solo si eliges ese método. En
   ese caso recibimos tu correo y tu nombre; **no publicamos nada** en tus redes ni
   accedemos a tus contactos.
 - **Render**: aloja nuestro servidor, que recibe las imágenes que subes y las envía a
